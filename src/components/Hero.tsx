@@ -70,7 +70,7 @@ export const Hero: React.FC<HeroProps> = ({ heroY, heroOpacity }) => {
             className="aspect-[4/5] rounded-[3rem] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.2)] border-[16px] border-white relative group"
           >
             <img 
-              src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=2013" 
+              src="https://lh3.googleusercontent.com/d/129jf9P9F3PYQS-g4E0wH2w5oUK4NhXm7" 
               alt="Obafemi Abati Foundation Hero" 
               className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
               referrerPolicy="no-referrer"
